@@ -1,0 +1,227 @@
+body {
+  background: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  background: #1f1f1f;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #ffffff;   /* ✅ ensures text is visible */
+  font-size: 16px;
+}
+
+.input-section button {
+  background: #ff9800;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  background: #e68900;
+}
+
+/* Tasks section */
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-card {
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.task-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-view span {
+  font-size: 16px;
+  color: #ffffff;   /* ✅ visible text */
+  cursor: pointer;
+}
+
+.task-view span.completed {
+  text-decoration: line-through;
+  color: #aaaaaa;   /* ✅ gray when completed */
+}
+
+
+
+/* Edit mode */
+.task-edit {
+  display: flex;
+  gap: 10px;
+}
+
+.task-edit input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: #ffffff;
+}
+
+.task-edit button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4caf50;
+  color: #ffffff;
+}
+.date-text {
+  display: block;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.todo-textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.todo-text {
+  white-space: pre-wrap; /* ✅ preserve new lines */
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.add-btn {
+   background: linear-gradient(135deg, #4cafef, #1976d2);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  width: auto;   /* 👈 keeps button size just enough for its content */
+  white-space: nowrap; /* prevents text wrapping */
+}
+
+.add-btn:hover {
+  background: linear-gradient(135deg, #1976d2, #4cafef);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+.add-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.tasks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.task-card {
+  background: #fff9c4; /* yellow sticky note */
+  border: 1px solid #fbc02d;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+}
+
+.task-view span {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: black;
+}
+
+.task-view span.completed {
+  text-decoration: line-through;
+  color: red;
+}
+
+.date-text {
+  font-size: 12px;
+  color: #666;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;   /* reduce space between buttons */
+}
+
+.actions button {
+  border: none;
+  cursor: pointer;
+  padding: 6px 2px;   /* smaller padding */
+  border-radius: 6px;
+  transition: 0.2s;
+  font-size: 14px;
+  background-color: transparent;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+.task-edit textarea {
+  width: 100%;
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  margin-bottom: 8px;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+  font-style: italic;
+}

@@ -1,3 +1,24 @@
+A modern Todo app built with Angular, showcasing clean UI, CRUD operations, and real-world Angular concepts.
+**🚀 Key Features** 
+Add, Edit & Delete Tasks – Multi-line notes like Android Notes
+Mark Complete / Pending – Toggle tasks with a click
+Timestamps – Created & Last Edited dates shown
+Responsive Grid Layout – Modern card-style view
+Simple & Colorful UI – Easy-to-read, minimal design
+
+**⚡ Tech Stack**
+Angular 17+
+TypeScript & SCSS
+Angular Forms (Two-way binding)
+Services & Dependency Injection
+
+**🛠 Installation**
+git clone https://github.com/kajalprajapati/Angular-App.git
+cd Angular-App
+npm install
+ng serve --open
+Visit http://localhost:4200 to see the app.
+
 # TodoManager
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.2.

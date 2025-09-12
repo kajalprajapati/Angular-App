@@ -1,80 +1,76 @@
-A modern Todo app built with Angular, showcasing clean UI, CRUD operations, and real-world Angular concepts.
-**🚀 Key Features** 
-Add, Edit & Delete Tasks – Multi-line notes like Android Notes
-Mark Complete / Pending – Toggle tasks with a click
-Timestamps – Created & Last Edited dates shown
-Responsive Grid Layout – Modern card-style view
-Simple & Colorful UI – Easy-to-read, minimal design
+# 📝 Todo Manager (Angular App)
+A simple yet powerful **Todo Manager** built with **Angular**.  
 
-**⚡ Tech Stack**
-Angular 17+
-TypeScript & SCSS
-Angular Forms (Two-way binding)
-Services & Dependency Injection
+This app demonstrates core Angular concepts with a **Angular fundamentals, component-driven design, services, and state management basic,clean UI and modern design**, perfect for learning and showcasing in interviews.
 
-**🛠 Installation**
-git clone https://github.com/kajalprajapati/Angular-App.git
-cd Angular-App
+A modern and colorful **Todo Manager** built with **Angular**, designed to showcase clean UI, reusable components, and CRUD functionality.  
+ 
+It’s perfect to highlight in interviews as a **real-world mini-project**.
+
+--------------------------------------------------------------------------------
+
+## 🚀 Features
+
+- ➕ **Add Task** – Quickly add new todos with a single click or Enter key.  
+- ✏️ **Edit Task** – Modify tasks inline with auto-save support.  
+- ❌ **Delete Task** – Remove tasks instantly.  
+- ✔ **Mark Complete** – Toggle tasks between complete and pending.  
+- 📅 **Timestamps** – Show "Added on" and "Edited on" with formatted date/time.  
+- 🗂 **Grid View Layout** – Tasks displayed as modern cards (like sticky notes).  
+- 🎨 **Modern UI** – Styled with CSS for a clean, mobile-friendly look.  
+
+--------------------------------------------------------------------------------
+
+## 📂 Project Structure
+todo-manager/
+┣ src/
+┃ ┣ app/
+┃ ┃ ┣ features/
+┃ ┃ ┃ ┗ todo/ # Todo module with component
+┃ ┃ ┣ models/ # Todo model (id, title, completed, createdAt, updatedAt)
+┃ ┃ ┣ services/ # Todo service (CRUD operations)
+┃ ┃ ┣ shared/ # Shared UI components (Navbar, Footer)
+┃ ┃ ┗ app.module.ts
+┣ Screenshots/ # Screenshots for demo
+┣ README.md
+┗ angular.json
+
+--------------------------------------------------------------------------------
+## 🖼 Screenshots 
+
+All application snapshots are available in the [`screenshorts`](./screenshorts) folder.  
+Please check them to see the app in action (Add, Edit, Delete, Grid View with timestamps).
+
+--------------------------------------------------------------------------------
+
+## 🛠️ Tech Stack
+- **Frontend:** Angular, TypeScript, HTML, CSS  
+- **Styling:** Responsive, modern UI with custom CSS  
+- **Data Handling:** Angular Services & Models
+
+
+## ⚙️ Environment
+- **Angular CLI:** 20.3.0
+- **Node:** 22.19.0
+- **Package Manager:** npm 10.9.3
+- **OS:** win32 x64
+
+
+--------------------------------------------------------------------------------
+
+## 📦 How to Run Locally
+
+1. ## Clone this repo:  
+   ```bash
+   git clone https://github.com/kajalprajapati/Angular-App.git
+   cd Angular-App/todo-manager
+
+2. ## Install dependencies:
 npm install
-ng serve --open
-Visit http://localhost:4200 to see the app.
+npm install -g @angular/cli
 
-# TodoManager
-
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.2.
-
-## Development server
-
-To start a local development server, run:
-
-```bash
+3. ## Run the app:
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+4. ## Open in browser:
+http://localhost:4200

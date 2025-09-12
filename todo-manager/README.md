@@ -62,7 +62,7 @@ Please check them to see the app in action (Add, Edit, Delete, Grid View with ti
 
 1. ## Clone this repo:  
    ```bash
-   git clone https://github.com/kajalprajapati/Angular-App.git
+   git clone <repo-url>
    cd Angular-App/todo-manager
 
 2. ## Install dependencies:
